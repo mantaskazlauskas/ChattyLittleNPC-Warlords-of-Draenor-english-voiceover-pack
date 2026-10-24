@@ -1,7 +1,7 @@
----@class ChattyLittleNpc_Warlords_of_Draenor_voiceovers
-local ChattyLittleNpc_Warlords_of_Draenor_voiceovers = _G["ChattyLittleNpc_Warlords_of_Draenor_voiceovers"]
+---@class ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers
+local ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers = _G["ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers"]
 
-ChattyLittleNpc_Warlords_of_Draenor_voiceovers.Voiceovers = {
+ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers.Voiceovers = {
     '101759_Gossip_13d91f91db7d69a8de1a9c442015247e.ogg',
     '101759_Gossip_13d91f91db7d69a8de1a9c442015247e_Female.ogg',
     '106902_Item_cc57498e6f24c809089c42a6777cae22.ogg',
@@ -6427,7 +6427,7 @@ ChattyLittleNpc_Warlords_of_Draenor_voiceovers.Voiceovers = {
     '99183_Gossip_b7f2f74062b89df3fa93b3d8f5760a50.ogg',
 }
 
-ChattyLittleNpc_Warlords_of_Draenor_voiceovers.VoiceoverDurations = {
+ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers.VoiceoverDurations = {
     ["101759_Gossip_13d91f91db7d69a8de1a9c442015247e.ogg"] = 1.46,
     ["101759_Gossip_13d91f91db7d69a8de1a9c442015247e_Female.ogg"] = 2.45,
     ["106902_Item_cc57498e6f24c809089c42a6777cae22.ogg"] = 28.33,
