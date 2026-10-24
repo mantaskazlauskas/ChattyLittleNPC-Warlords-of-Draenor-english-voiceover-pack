@@ -1,5 +1,6 @@
 ---@class ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers
-local ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers = _G["ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers"]
+local ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers = {}
+_G["ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers"] = ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers
 
 ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers.Voiceovers = {
     '101759_Gossip_13d91f91db7d69a8de1a9c442015247e.ogg',
