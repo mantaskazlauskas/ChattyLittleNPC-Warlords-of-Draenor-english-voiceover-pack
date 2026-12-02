@@ -1,4 +1,10 @@
 package-as: ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers
+
+# The addon folder sits one level down in the repo. The packager copies the
+# repo into ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers/, so move the inner folder up to the top of the zip
+# (same as the base ChattyLittleNpc repo); without this the zip is nested twice.
+move-folders:
+  ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers/ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers: ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers
 ignore:
   - release.py
   - deploy.py
@@ -8,3 +14,5 @@ ignore:
   - .github
   - .venv
   - .luarc.json
+  - ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers/.vscode
+  - ChattyLittleNpc_Warlords_of_Draenor_enUS_voiceovers/voiceovers/rename.py

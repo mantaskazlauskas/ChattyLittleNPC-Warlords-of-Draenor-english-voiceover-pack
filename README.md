@@ -74,7 +74,7 @@ Files must be `.ogg`. The generator also lists `.mp3` files, but ChattyLittleNPC
    ChattyLittleNPC only knows about files listed here, so a file that isn't in the list never plays.
 3. Bump `## Version` in that pack's `.toc`.
 
-The release workflow regenerates the list too, so a stale committed list can't end up in a release. Regenerating locally is still needed for local testing.
+The GitHub release workflow regenerates the list too, so a stale committed list can't end up in the GitHub ZIPs. **CurseForge is different:** its packager builds from the tagged commit as it is (`pkgmeta.yaml`), so the committed `VoiceoversList.lua` is what CurseForge users get. Regenerate and commit it before tagging a release.
 
 ### Testing in game
 ```powershell
