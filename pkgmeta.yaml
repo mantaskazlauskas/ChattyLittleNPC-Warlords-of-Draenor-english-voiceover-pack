@@ -10,6 +10,7 @@ ignore:
   - deploy.py
   - generate_voiceovers_list.py
   - README.md
+  - CURSEFORGE.md
   - .vscode
   - .github
   - .venv

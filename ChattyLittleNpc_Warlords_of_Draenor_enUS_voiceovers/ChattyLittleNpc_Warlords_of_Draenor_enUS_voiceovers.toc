@@ -4,5 +4,6 @@
 ## Author: Tuubby
 ## Version: 3.2.6
 ## Dependencies: ChattyLittleNPC
+## Group: ChattyLittleNpc
 
 VoiceoversList.lua
